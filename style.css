@@ -1,0 +1,96 @@
+/* Estilos globais */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8e4e1;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(145deg, #f8e4e1, #f7e3d8);
+}
+
+.container {
+  background: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+  font-size: 36px;
+  font-family: 'Pacifico', cursive;
+  color: #ff6f61;
+  margin-bottom: 30px;
+}
+
+label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ff6f61;
+  margin-bottom: 8px;
+  display: block;
+  text-align: left;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 2px solid #ffcccb;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #555;
+  background-color: #fdf1f0;
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
+}
+
+input[type="text"]:focus {
+  border-color: #ff6f61;
+  box-shadow: 0 0 8px rgba(255, 111, 97, 0.3);
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background-color: #ff6f61;
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #ff4a35;
+  transform: scale(1.05);
+}
+
+#resultado {
+  font-size: 22px;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #ff6f61;
+  letter-spacing: 0.5px;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.result-container {
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animação para fade-in */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

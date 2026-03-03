@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Inteligente</title>
+  <!-- Link para o CSS externo -->
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Checkout Inteligente</h1>
+
+    <form id="checkoutForm">
+      <label for="inputPreco">Preço (R$):</label>
+      <input type="text" id="inputPreco" value="125.50">
+
+      <label for="inputQtd">Quantidade:</label>
+      <input type="text" id="inputQtd" value="3">
+
+      <label for="inputCupom">Tem cupom de desconto?</label>
+      <input type="text" id="inputCupom" value="true">
+
+      <button type="button" onclick="calcularCheckout()">Calcular Total</button>
+    </form>
+
+    <div id="resultado" class="result-container"></div>
+  </div>
+
+  <!-- Script JavaScript colocado no final -->
+  <script src="checkout.js"></script>
+</body>
+</html>
